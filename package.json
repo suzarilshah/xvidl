@@ -1,0 +1,13 @@
+{
+  "name": "xvidl",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker to extract video URLs from X/Twitter",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
